@@ -10,7 +10,7 @@ credit:
   url: https://www.pexels.com/@cookiecutter
   source: Pexels
   license: Pexels License
-draft: true
+draft: false
 ---
 
 [Part one](/blog/outgrowing-my-raspberry-pi-a-3u-home-server-parts-list/#storage-start-small-grow-live)
